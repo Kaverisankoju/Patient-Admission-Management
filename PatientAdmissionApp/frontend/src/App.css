@@ -1,0 +1,299 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f6fb;
+  color: #17243a;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+.app {
+  max-width: 1450px;
+  margin: auto;
+  padding: 32px 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #123d70;
+  color: white;
+  padding: 32px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 2px;
+  opacity: .8;
+}
+
+.header h1 {
+  margin: 8px 0;
+  font-size: 30px;
+}
+
+.subtitle {
+  color: #748197;
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.header .subtitle {
+  color: #d6e4f5;
+}
+
+.header-icon {
+  font-size: 48px;
+  background: #ffffff20;
+  padding: 12px 20px;
+  border-radius: 12px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.stat-card, .panel {
+  background: white;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 3px 14px #1a31500b;
+}
+
+.stat-card span {
+  display: block;
+  color: #718096;
+  font-size: 14px;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 28px;
+  margin-top: 10px;
+  color: #174c85;
+}
+
+.panel {
+  margin-bottom: 24px;
+}
+
+.panel h2 {
+  font-size: 20px;
+  margin: 0 0 22px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #394b63;
+}
+
+input, select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #d6deea;
+  border-radius: 7px;
+  background: white;
+  color: #26364b;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #2876c7;
+  box-shadow: 0 0 0 2px #2876c720;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 9px 13px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.primary-btn {
+  background: #1768b5;
+  color: white;
+  padding: 12px 22px;
+}
+
+.secondary-btn {
+  background: #e8edf4;
+  color: #34445a;
+}
+
+.error {
+  color: #c62828;
+  background: #fff0f0;
+  padding: 11px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.list-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 1050px;
+  font-size: 13px;
+}
+
+th, td {
+  text-align: left;
+  padding: 13px 11px;
+  border-bottom: 1px solid #e8edf3;
+}
+
+th {
+  background: #f1f5fa;
+  color: #45566d;
+  font-weight: 700;
+}
+
+td {
+  color: #34445a;
+}
+
+.empty {
+  text-align: center;
+  padding: 30px;
+  color: #78869a;
+}
+
+.status {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.status.admitted {
+  color: #167347;
+  background: #e2f6eb;
+}
+
+.status.discharged {
+  color: #566477;
+  background: #e9edf2;
+}
+
+.actions {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.edit-btn {
+  background: #e5f0ff;
+  color: #1768b5;
+}
+
+.discharge-btn {
+  background: #e2f6eb;
+  color: #167347;
+}
+
+.delete-btn {
+  background: #ffebeb;
+  color: #c62828;
+}
+
+footer {
+  text-align: center;
+  color: #8290a2;
+  padding: 12px;
+  font-size: 13px;
+}
+
+@media (max-width: 800px) {
+  .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .app {
+    padding: 14px;
+  }
+
+  .header {
+    padding: 22px;
+  }
+
+  .header h1 {
+    font-size: 23px;
+  }
+
+  .header-icon {
+    display: none;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .form-grid, .filters {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+}
